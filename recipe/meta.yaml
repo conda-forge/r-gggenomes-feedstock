@@ -3,7 +3,7 @@
 
 package:
   name: r-gggenomes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8cbc519e7026c0d4958559f4f8d355bc5ead6100a66ef2a70a8a7a5b97df2c40
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
